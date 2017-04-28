@@ -15,4 +15,5 @@ If you want to push a new version to Bitrise do the following:
 - head over to the repo and you will see a `Compare & pull request` button in the 'Your recently pushed branches:' section,
    which will bring you to the 'Open a pull request' page, where you can review and create your Pull Request.
 - on the PR mark all requirements and write some comments of what has changed, and submit the PR.
+- once the PR has been accepted and merge, you can remove the forked `bitrise-steplib` repo. 
 
